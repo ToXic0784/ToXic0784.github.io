@@ -3,6 +3,9 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.toxic0784.twa",
-    "sha256_cert_fingerprints": ["A8:25:A0:6C:51:44:A6:86:C3:97:A7:1A:A8:E0:66:6A:9D:0A:14:30:E6:80:D6:8D:F2:8E:45:00:66:2F:C0:ED"]
+    "sha256_cert_fingerprints": [
+      "A8:25:A0:6C:51:44:A6:86:C3:97:A7:1A:A8:E0:66:6A:9D:0A:14:30:E6:80:D6:8D:F2:8E:45:00:66:2F:C0:ED",
+      "BD:77:67:17:B2:46:2E:37:0A:24:C9:7D:AC:5B:90:5F:61:0D:7E:73:56:02:CB:0A:7C:E5:C2:F0:40:1B:35:D8"
+    ]
   }
 }]
